@@ -1,0 +1,17 @@
+{
+    "geode": "6.0.0",
+    "gd": { "android": "2.2091", "ios": "2.2091" },
+    "version": "v1.0.0",
+    "id": "honislav.hide-pause",
+    "name": "Hide Pause",
+    "developer": "Honislav",
+    "description": "Hides the pause button on mobile.",
+    "settings": {
+        "disable-tap": {
+            "type": "bool",
+            "name": "Disable Tapping",
+            "description": "Also stop the hidden button from pausing. On iOS you may have no way to pause.",
+            "default": false
+        }
+    }
+}
